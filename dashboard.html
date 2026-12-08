@@ -49,7 +49,10 @@
 
       <div class="app-window">
         <div class="app-topbar">
-          <span>MW</span>
+          <div class="app-brand">
+            <span class="logo-icon">&#10003;</span>
+            <span class="app-brand-name"><span>Mortgage</span><span>Wise</span></span>
+          </div>
           <span>Dashboard</span>
           <span>Applications</span>
           <span>Documents</span>
@@ -99,12 +102,12 @@
           </div>
 
           <table>
-            <thead><tr><th>Document Type</th><th>System Note</th><th>Status</th></tr></thead>
+            <thead><tr><th>Document Type</th><th>System Note</th><th>Status</th><th>Action</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bank statement</strong></td><td>April statement &bull; page 2 may be missing</td><td><span class="badge badge-red">Missing page</span></td></tr>
-              <tr><td><strong>Pay stubs</strong></td><td>Most recent 30 days verified</td><td><span class="badge badge-green">Passed checks</span></td></tr>
-              <tr><td><strong>2025 W-2</strong></td><td>Name and tax year match application</td><td><span class="badge badge-green">Passed checks</span></td></tr>
-              <tr><td><strong>2025 Tax return</strong></td><td>2025 return requested from borrower</td><td><span class="badge badge-gray">Awaiting upload</span></td></tr>
+              <tr><td><strong>Bank statement</strong></td><td>April statement &bull; page 2 may be missing</td><td><span class="badge badge-red">Missing page</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td><strong>Pay stubs</strong></td><td>Most recent 30 days verified</td><td><span class="badge badge-green">Passed checks</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td><strong>2025 W-2</strong></td><td>Name and tax year match application</td><td><span class="badge badge-green">Passed checks</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td><strong>2025 Tax return</strong></td><td>2025 return requested from borrower</td><td><span class="badge badge-gray">Awaiting upload</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
             </tbody>
           </table>
         </div>
