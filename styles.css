@@ -1,0 +1,467 @@
+/* =========================================
+   MortgageWise - Intro to Web Design CSS
+   Color Palette from Slide 09:
+   - Deep Emerald: #075B3C
+   - Fresh Green:  #16A765
+   - Soft Mint:    #DDF5E8
+   - Off-White:    #F7FAF8
+   ========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #F7FAF8;
+  color: #1F2937;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --- Navigation Bar --- */
+header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E5E7EB;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.logo-icon {
+  background-color: #075B3C;
+  color: #FFFFFF;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.logo-mortgage {
+  color: #075B3C;
+}
+
+.logo-wise {
+  color: #16A765;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #075B3C;
+  background-color: #DDF5E8;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #16A765;
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #075B3C;
+}
+
+.btn-outline {
+  background-color: #FFFFFF;
+  color: #075B3C;
+  border-color: #075B3C;
+}
+
+.btn-outline:hover {
+  background-color: #DDF5E8;
+}
+
+/* --- Hero Section --- */
+.hero {
+  background-color: #075B3C;
+  color: #FFFFFF;
+  padding: 64px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #16A765;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.hero .eyebrow {
+  color: #DDF5E8;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #E5E7EB;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* --- White Workspace Preview Card (Slide 1 & 8) --- */
+.preview-card {
+  background-color: #FFFFFF;
+  color: #1F2937;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.preview-card h3 {
+  color: #075B3C;
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+
+.doc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.doc-row:last-child {
+  border-bottom: none;
+}
+
+/* --- Status Badges (Slide 1 & 14) --- */
+.badge {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.badge-green {
+  background-color: #DDF5E8;
+  color: #075B3C;
+}
+
+.badge-amber {
+  background-color: #FEF3C7;
+  color: #B45309;
+}
+
+.badge-red {
+  background-color: #FEE2E2;
+  color: #B91C1C;
+}
+
+.badge-blue {
+  background-color: #E0F2FE;
+  color: #0369A1;
+}
+
+.badge-gray {
+  background-color: #F3F4F6;
+  color: #4B5563;
+}
+
+/* --- General Sections & Cards --- */
+section {
+  padding: 60px 0;
+}
+
+.section-header {
+  margin-bottom: 36px;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  color: #075B3C;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  font-size: 1.05rem;
+  color: #4B5563;
+  max-width: 720px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+  color: #075B3C;
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+}
+
+.card p {
+  color: #4B5563;
+  font-size: 0.95rem;
+}
+
+/* Colored Left Borders from Slides 2, 10, 11 */
+.border-green { border-left: 5px solid #16A765; }
+.border-amber { border-left: 5px solid #F59E0B; }
+.border-blue  { border-left: 5px solid #64748B; }
+
+.step-badge {
+  background-color: #DDF5E8;
+  color: #075B3C;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.callout-banner {
+  background-color: #DDF5E8;
+  border-radius: 10px;
+  padding: 18px 24px;
+  color: #075B3C;
+  font-weight: 500;
+  margin-top: 32px;
+}
+
+/* --- Dashboard App Mockup (Slides 10, 11, 12) --- */
+.app-window {
+  background-color: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.app-topbar {
+  background-color: #075B3C;
+  color: #FFFFFF;
+  padding: 14px 24px;
+  display: flex;
+  gap: 24px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.app-body {
+  padding: 28px;
+}
+
+.stat-box {
+  background-color: #F7FAF8;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.stat-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #075B3C;
+}
+
+/* --- Simple Clean Table --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+th, td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+th {
+  color: #075B3C;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- Form Styling (Get Started / Contact Page) --- */
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #075B3C;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #FFFFFF;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #16A765;
+  box-shadow: 0 0 0 3px #DDF5E8;
+}
+
+.success-message {
+  display: none;
+  background-color: #DDF5E8;
+  border: 1px solid #16A765;
+  color: #075B3C;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #075B3C;
+  color: #FFFFFF;
+  padding: 40px 0;
+  margin-top: 40px;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #DDF5E8;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- Responsive Mobile Adjustments --- */
+@media (max-width: 850px) {
+  .hero-grid,
+  .grid-3,
+  .grid-2,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
