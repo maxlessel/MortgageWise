@@ -431,6 +431,16 @@ th {
   letter-spacing: 0.5px;
 }
 
+.source-link {
+  color: #075B3C;
+  text-decoration-color: #16A765;
+  text-underline-offset: 3px;
+}
+
+.source-link:hover {
+  color: #16A765;
+}
+
 .prototype-button {
   padding: 6px 12px;
   border: 1px solid #075B3C;
