@@ -574,3 +574,170 @@ footer {
   color: #16A765;
   font-weight: 800;
 }
+
+@media (max-width: 720px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  header {
+    padding: 12px 0;
+  }
+
+  .nav-wrapper {
+    justify-content: center;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  nav li:last-child {
+    grid-column: 1 / -1;
+  }
+
+  nav a {
+    display: block;
+    padding: 8px 6px;
+    text-align: center;
+    font-size: 0.88rem;
+  }
+
+  .hero {
+    padding: 44px 0;
+  }
+
+  .hero-grid,
+  .page-header-inner,
+  .grid-2,
+  .grid-3,
+  .feature-row,
+  .insight-grid,
+  .process-path {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-grid {
+    gap: 28px;
+  }
+
+  .hero h1,
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .page-header {
+    padding: 28px 0;
+  }
+
+  .page-header-inner {
+    gap: 20px;
+  }
+
+  .page-header img {
+    max-height: 180px;
+  }
+
+  section {
+    padding: 44px 0;
+  }
+
+  .section-header {
+    margin-bottom: 24px;
+  }
+
+  .section-header h2 {
+    font-size: 1.65rem;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .card,
+  .preview-card {
+    padding: 18px;
+  }
+
+  .app-topbar {
+    overflow-x: auto;
+    gap: 18px;
+    white-space: nowrap;
+  }
+
+  .app-body {
+    padding: 18px;
+  }
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  th,
+  td {
+    white-space: nowrap;
+  }
+
+  .process-step {
+    border-right: 0;
+    border-bottom: 1px solid #D9E2DD;
+  }
+
+  .process-step:last-child {
+    border-bottom: 0;
+  }
+
+  .insight-stat {
+    padding: 0 0 0 16px;
+  }
+
+  .footer-flex {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-links {
+    gap: 12px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero h1,
+  .page-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    text-align: center;
+  }
+
+  .grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-body {
+    padding: 14px;
+  }
+}
