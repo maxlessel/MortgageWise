@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started &amp; Contact | MortgageWise</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#10003;</span>
+        <span><span class="logo-mortgage">Mortgage</span><span class="logo-wise">Wise</span></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="dashboard.html">Platform Demo</a></li>
+          <li><a href="get-started.html" class="btn btn-primary">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Form Section (Slides 6 & 8) -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Get Started</span>
+        <h2>Connect with MortgageWise.</h2>
+        <p>Whether you are an independent loan officer requesting a demo or a borrower submitting a document inquiry, fill out the form below.</p>
+      </div>
+
+      <div class="grid-2" style="align-items: start;">
+        <!-- Working Interactive Form -->
+        <div class="card">
+          <h3>Request a Demo or Send a Message</h3>
+          <p style="margin-bottom: 20px;">All required fields are marked with *.</p>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g., Jordan Taylor" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Work or Personal Email *</label>
+              <input type="email" id="email" name="email" placeholder="e.g., jordan@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="role">I am a... *</label>
+              <select id="role" name="role" required>
+                <option value="">-- Select your role --</option>
+                <option value="Loan Officer">Independent Mortgage Loan Officer</option>
+                <option value="Brokerage">Mortgage Brokerage / Team</option>
+                <option value="Borrower">Borrower</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="interest">How can we help? *</label>
+              <select id="interest" name="interest" required>
+                <option value="Request a Demo">Request a Product Demo</option>
+                <option value="Early Access">Join Early Access Waitlist</option>
+                <option value="Borrower Support">Borrower Upload Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Notes</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us a little about your workflow or questions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+          </form>
+
+          <!-- Instant Confirmation Message (Works cleanly on GitHub Pages) -->
+          <div id="confirmationBox" class="success-message">
+            <strong>Thank you, <span id="confirmName"></span>!</strong>
+            <p style="margin-top: 6px; color: #075B3C;">Your inquiry (<span id="confirmInterest"></span>) has been received. A MortgageWise specialist will follow up at <strong id="confirmEmail"></strong> within 1 business day.</p>
+          </div>
+        </div>
+
+        <!-- Side Context Cards -->
+        <div>
+          <div class="card border-green" style="margin-bottom: 20px;">
+            <h3>For Independent Loan Officers</h3>
+            <p>See how MortgageWise centralizes W-2s, pay stubs, bank statements, and tax returns so you spend less time chasing files.</p>
+          </div>
+
+          <div class="card border-blue" style="margin-bottom: 20px;">
+            <h3>For Borrowers</h3>
+            <p>Simple, guided checklists make it clear which documents are complete and which items need a quick replacement upload.</p>
+          </div>
+
+          <div class="card">
+            <h3>Project Team</h3>
+            <p><strong>Creators:</strong> Max Lessel, Maxi Klaus, Cross Semptimphelter<br>
+            <strong>Project Update:</strong> November / December 2026</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong>MortgageWise</strong> &bull; A proposed website experience for independent loan officers.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="dashboard.html">Platform Demo</a>
+        <a href="get-started.html">Get Started</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Small script so the form works smoothly on static GitHub Pages without 404 errors -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const name = document.getElementById("fullName").value;
+      const email = document.getElementById("email").value;
+      const interest = document.getElementById("interest").value;
+
+      document.getElementById("confirmName").textContent = name;
+      document.getElementById("confirmEmail").textContent = email;
+      document.getElementById("confirmInterest").textContent = interest;
+
+      document.getElementById("confirmationBox").style.display = "block";
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+
+</body>
+</html>
