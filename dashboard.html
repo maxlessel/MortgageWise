@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platform Demo | MortgageWise</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#10003;</span>
+        <span><span class="logo-mortgage">Mortgage</span><span class="logo-wise">Wise</span></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="dashboard.html" class="active">Platform Demo</a></li>
+          <li><a href="get-started.html" class="btn btn-primary">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Loan Officer Dashboard Mockup (Slide 10) -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Platform Preview</span>
+        <h2>Loan Officer Dashboard: Make the next action obvious.</h2>
+        <p>A front-end preview of how independent loan officers track their active pipeline and spot document exceptions.</p>
+      </div>
+
+      <div class="app-window">
+        <div class="app-topbar">
+          <span>MW</span>
+          <span>Dashboard</span>
+          <span>Applications</span>
+          <span>Documents</span>
+        </div>
+
+        <div class="app-body">
+          <p style="color: #6B7280; font-size: 0.9rem;">Welcome back</p>
+          <h3 style="color: #075B3C; font-size: 1.5rem; margin-bottom: 20px;">Your application pipeline</h3>
+
+          <!-- Top Summary Cards -->
+          <div class="grid-4" style="margin-bottom: 32px;">
+            <div class="stat-box">
+              <div class="stat-number">12</div>
+              <div>Active files</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number">4</div>
+              <div>Awaiting docs</div>
+            </div>
+            <div class="stat-box" style="border-left: 4px solid #F59E0B;">
+              <div class="stat-number" style="color: #B45309;">3</div>
+              <div>Needs attention</div>
+            </div>
+            <div class="stat-box" style="border-left: 4px solid #16A765;">
+              <div class="stat-number" style="color: #16A765;">5</div>
+              <div>Ready for review</div>
+            </div>
+          </div>
+
+          <!-- Borrower Pipeline Table -->
+          <span class="eyebrow">Applications</span>
+          <table>
+            <thead>
+              <tr>
+                <th>Borrower</th>
+                <th>Document Progress</th>
+                <th>Status</th>
+                <th>Last Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Maria Garcia</strong></td>
+                <td>3 of 4 docs</td>
+                <td><span class="badge badge-red">Needs attention</span></td>
+                <td>Today, 10:42 AM</td>
+              </tr>
+              <tr>
+                <td><strong>David Johnson</strong></td>
+                <td>4 of 4 docs</td>
+                <td><span class="badge badge-green">Ready for review</span></td>
+                <td>Yesterday, 4:15 PM</td>
+              </tr>
+              <tr>
+                <td><strong>Priya Patel</strong></td>
+                <td>2 of 4 docs</td>
+                <td><span class="badge badge-gray">Awaiting docs</span></td>
+                <td>Dec 5, 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Individual Application Detail View (Slides 11 & 12) -->
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Exception-First Review</span>
+        <h2>Individual Application: Maria Garcia</h2>
+      </div>
+
+      <div class="app-window">
+        <div class="app-body">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+            <div>
+              <h3 style="color: #075B3C; font-size: 1.35rem;">Garcia Application Checklist</h3>
+              <p style="color: #6B7280; font-size: 0.9rem;">Borrower: Maria Garcia &bull; Last activity: Today, 10:42 AM</p>
+            </div>
+            <span class="badge badge-amber">1 Item Needs Attention</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Document Type</th>
+                <th>System Note</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bank statement</strong></td>
+                <td>April statement &bull; page 2 may be missing</td>
+                <td><span class="badge badge-red">Missing page</span></td>
+              </tr>
+              <tr>
+                <td><strong>Pay stubs</strong></td>
+                <td>Most recent 30 days verified</td>
+                <td><span class="badge badge-green">Passed checks</span></td>
+              </tr>
+              <tr>
+                <td><strong>2025 W-2</strong></td>
+                <td>Name and tax year match application</td>
+                <td><span class="badge badge-green">Passed checks</span></td>
+              </tr>
+              <tr>
+                <td><strong>2025 Tax return</strong></td>
+                <td>2025 return requested from borrower</td>
+                <td><span class="badge badge-gray">Awaiting upload</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong>MortgageWise</strong> &bull; A proposed website experience for independent loan officers.
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="dashboard.html">Platform Demo</a>
+        <a href="get-started.html">Get Started</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
