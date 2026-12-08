@@ -27,7 +27,18 @@
     </div>
   </header>
 
-  <!-- Form Section (Slides 6 & 8) -->
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container page-header-inner">
+      <div>
+        <span class="eyebrow" style="color:#DDF5E8">Get Started</span>
+        <h1>Connect with MortgageWise</h1>
+      </div>
+      <img src="images/contact-header.svg" alt="Illustration of a contact and inquiry form">
+    </div>
+  </section>
+
+  <!-- Form Section -->
   <section>
     <div class="container">
       <div class="section-header">
@@ -42,7 +53,7 @@
           <h3>Request a Demo or Send a Message</h3>
           <p style="margin-bottom: 20px;">All required fields are marked with *.</p>
 
-          <form id="contactForm">
+          <form id="contactForm" action="https://formspree.io/f/xjyrkokk" method="POST">
             <div class="form-group">
               <label for="fullName">Full Name *</label>
               <input type="text" id="fullName" name="fullName" placeholder="e.g., Jordan Taylor" required>
@@ -79,12 +90,6 @@
 
             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
           </form>
-
-          <!-- Instant Confirmation Message (Works cleanly on GitHub Pages) -->
-          <div id="confirmationBox" class="success-message">
-            <strong>Thank you, <span id="confirmName"></span>!</strong>
-            <p style="margin-top: 6px; color: #075B3C;">Your inquiry (<span id="confirmInterest"></span>) has been received. A MortgageWise specialist will follow up at <strong id="confirmEmail"></strong> within 1 business day.</p>
-          </div>
         </div>
 
         <!-- Side Context Cards -->
@@ -124,23 +129,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- Small script so the form works smoothly on static GitHub Pages without 404 errors -->
-  <script>
-    document.getElementById("contactForm").addEventListener("submit", function(event) {
-      event.preventDefault();
-      const name = document.getElementById("fullName").value;
-      const email = document.getElementById("email").value;
-      const interest = document.getElementById("interest").value;
-
-      document.getElementById("confirmName").textContent = name;
-      document.getElementById("confirmEmail").textContent = email;
-      document.getElementById("confirmInterest").textContent = interest;
-
-      document.getElementById("confirmationBox").style.display = "block";
-      document.getElementById("contactForm").reset();
-    });
-  </script>
 
 </body>
 </html>

@@ -27,7 +27,18 @@
     </div>
   </header>
 
-  <!-- Loan Officer Dashboard Mockup (Slide 10) -->
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container page-header-inner">
+      <div>
+        <span class="eyebrow" style="color:#DDF5E8">Platform Preview</span>
+        <h1>MortgageWise loan officer dashboard</h1>
+      </div>
+      <img src="images/dashboard-header.svg" alt="Illustration of a mortgage loan officer dashboard">
+    </div>
+  </section>
+
+  <!-- Loan Officer Dashboard -->
   <section>
     <div class="container">
       <div class="section-header">
@@ -48,56 +59,20 @@
           <p style="color: #6B7280; font-size: 0.9rem;">Welcome back</p>
           <h3 style="color: #075B3C; font-size: 1.5rem; margin-bottom: 20px;">Your application pipeline</h3>
 
-          <!-- Top Summary Cards -->
           <div class="grid-4" style="margin-bottom: 32px;">
-            <div class="stat-box">
-              <div class="stat-number">12</div>
-              <div>Active files</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-number">4</div>
-              <div>Awaiting docs</div>
-            </div>
-            <div class="stat-box" style="border-left: 4px solid #F59E0B;">
-              <div class="stat-number" style="color: #B45309;">3</div>
-              <div>Needs attention</div>
-            </div>
-            <div class="stat-box" style="border-left: 4px solid #16A765;">
-              <div class="stat-number" style="color: #16A765;">5</div>
-              <div>Ready for review</div>
-            </div>
+            <div class="stat-box"><div class="stat-number">12</div><div>Active files</div></div>
+            <div class="stat-box"><div class="stat-number">4</div><div>Awaiting docs</div></div>
+            <div class="stat-box" style="border-left: 4px solid #F59E0B;"><div class="stat-number" style="color: #B45309;">3</div><div>Needs attention</div></div>
+            <div class="stat-box" style="border-left: 4px solid #16A765;"><div class="stat-number" style="color: #16A765;">5</div><div>Ready for review</div></div>
           </div>
 
-          <!-- Borrower Pipeline Table -->
           <span class="eyebrow">Applications</span>
           <table>
-            <thead>
-              <tr>
-                <th>Borrower</th>
-                <th>Document Progress</th>
-                <th>Status</th>
-                <th>Last Activity</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Borrower</th><th>Document Progress</th><th>Status</th><th>Last Activity</th></tr></thead>
             <tbody>
-              <tr>
-                <td><strong>Maria Garcia</strong></td>
-                <td>3 of 4 docs</td>
-                <td><span class="badge badge-red">Needs attention</span></td>
-                <td>Today, 10:42 AM</td>
-              </tr>
-              <tr>
-                <td><strong>David Johnson</strong></td>
-                <td>4 of 4 docs</td>
-                <td><span class="badge badge-green">Ready for review</span></td>
-                <td>Yesterday, 4:15 PM</td>
-              </tr>
-              <tr>
-                <td><strong>Priya Patel</strong></td>
-                <td>2 of 4 docs</td>
-                <td><span class="badge badge-gray">Awaiting docs</span></td>
-                <td>Dec 5, 2026</td>
-              </tr>
+              <tr><td><strong>Maria Garcia</strong></td><td>3 of 4 docs</td><td><span class="badge badge-red">Needs attention</span></td><td>Today, 10:42 AM</td></tr>
+              <tr><td><strong>David Johnson</strong></td><td>4 of 4 docs</td><td><span class="badge badge-green">Ready for review</span></td><td>Yesterday, 4:15 PM</td></tr>
+              <tr><td><strong>Priya Patel</strong></td><td>2 of 4 docs</td><td><span class="badge badge-gray">Awaiting docs</span></td><td>Dec 5, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -105,7 +80,7 @@
     </div>
   </section>
 
-  <!-- Individual Application Detail View (Slides 11 & 12) -->
+  <!-- Individual Application Detail View -->
   <section style="padding-top: 10px;">
     <div class="container">
       <div class="section-header">
@@ -124,34 +99,12 @@
           </div>
 
           <table>
-            <thead>
-              <tr>
-                <th>Document Type</th>
-                <th>System Note</th>
-                <th>Status</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Document Type</th><th>System Note</th><th>Status</th></tr></thead>
             <tbody>
-              <tr>
-                <td><strong>Bank statement</strong></td>
-                <td>April statement &bull; page 2 may be missing</td>
-                <td><span class="badge badge-red">Missing page</span></td>
-              </tr>
-              <tr>
-                <td><strong>Pay stubs</strong></td>
-                <td>Most recent 30 days verified</td>
-                <td><span class="badge badge-green">Passed checks</span></td>
-              </tr>
-              <tr>
-                <td><strong>2025 W-2</strong></td>
-                <td>Name and tax year match application</td>
-                <td><span class="badge badge-green">Passed checks</span></td>
-              </tr>
-              <tr>
-                <td><strong>2025 Tax return</strong></td>
-                <td>2025 return requested from borrower</td>
-                <td><span class="badge badge-gray">Awaiting upload</span></td>
-              </tr>
+              <tr><td><strong>Bank statement</strong></td><td>April statement &bull; page 2 may be missing</td><td><span class="badge badge-red">Missing page</span></td></tr>
+              <tr><td><strong>Pay stubs</strong></td><td>Most recent 30 days verified</td><td><span class="badge badge-green">Passed checks</span></td></tr>
+              <tr><td><strong>2025 W-2</strong></td><td>Name and tax year match application</td><td><span class="badge badge-green">Passed checks</span></td></tr>
+              <tr><td><strong>2025 Tax return</strong></td><td>2025 return requested from borrower</td><td><span class="badge badge-gray">Awaiting upload</span></td></tr>
             </tbody>
           </table>
         </div>
