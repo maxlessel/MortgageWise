@@ -35,7 +35,7 @@
         <span class="eyebrow" style="color:#DDF5E8">Platform Preview</span>
         <h1>MortgageWise loan officer dashboard</h1>
       </div>
-      <img src="images/dashboard-header.svg" alt="Illustration of a mortgage loan officer dashboard">
+      <img class="dashboard-header-image" src="images/dashboard-header.svg" alt="Illustration of a mortgage loan officer dashboard">
     </div>
   </section>
 
@@ -71,12 +71,12 @@
           </div>
 
           <span class="eyebrow">Applications</span>
-          <table>
+          <table class="pipeline-table">
             <thead><tr><th>Borrower</th><th>Document Progress</th><th>Status</th><th>Last Activity</th></tr></thead>
             <tbody>
-              <tr><td><strong>Maria Garcia</strong></td><td>3 of 4 docs</td><td><span class="badge badge-red">Needs attention</span></td><td>Today, 10:42 AM</td></tr>
-              <tr><td><strong>David Johnson</strong></td><td>4 of 4 docs</td><td><span class="badge badge-green">Ready for review</span></td><td>Yesterday, 4:15 PM</td></tr>
-              <tr><td><strong>Priya Patel</strong></td><td>2 of 4 docs</td><td><span class="badge badge-gray">Awaiting docs</span></td><td>Dec 5, 2026</td></tr>
+              <tr><td data-label="Borrower"><strong>Maria Garcia</strong></td><td data-label="Document Progress">3 of 4 docs</td><td data-label="Status"><span class="badge badge-red">Needs attention</span></td><td data-label="Last Activity">Today, 10:42 AM</td></tr>
+              <tr><td data-label="Borrower"><strong>David Johnson</strong></td><td data-label="Document Progress">4 of 4 docs</td><td data-label="Status"><span class="badge badge-green">Ready for review</span></td><td data-label="Last Activity">Yesterday, 4:15 PM</td></tr>
+              <tr><td data-label="Borrower"><strong>Priya Patel</strong></td><td data-label="Document Progress">2 of 4 docs</td><td data-label="Status"><span class="badge badge-gray">Awaiting docs</span></td><td data-label="Last Activity">Dec 5, 2026</td></tr>
             </tbody>
           </table>
         </div>
@@ -102,13 +102,13 @@
             <span class="badge badge-amber">1 Item Needs Attention</span>
           </div>
 
-          <table>
+          <table class="checklist-table">
             <thead><tr><th>Document Type</th><th>System Note</th><th>Status</th><th>Action</th></tr></thead>
             <tbody>
-              <tr><td><strong>Bank statement</strong></td><td>April statement &bull; page 2 may be missing</td><td><span class="badge badge-red">Missing page</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
-              <tr><td><strong>Pay stubs</strong></td><td>Most recent 30 days verified</td><td><span class="badge badge-green">Passed checks</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
-              <tr><td><strong>2025 W-2</strong></td><td>Name and tax year match application</td><td><span class="badge badge-green">Passed checks</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
-              <tr><td><strong>2025 Tax return</strong></td><td>2025 return requested from borrower</td><td><span class="badge badge-gray">Awaiting upload</span></td><td><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td data-label="Document Type"><strong>Bank statement</strong></td><td data-label="System Note">April statement &bull; page 2 may be missing</td><td data-label="Status"><span class="badge badge-red">Missing page</span></td><td data-label="Action"><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td data-label="Document Type"><strong>Pay stubs</strong></td><td data-label="System Note">Most recent 30 days verified</td><td data-label="Status"><span class="badge badge-green">Passed checks</span></td><td data-label="Action"><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td data-label="Document Type"><strong>2025 W-2</strong></td><td data-label="System Note">Name and tax year match application</td><td data-label="Status"><span class="badge badge-green">Passed checks</span></td><td data-label="Action"><button type="button" class="prototype-button">View</button></td></tr>
+              <tr><td data-label="Document Type"><strong>2025 Tax return</strong></td><td data-label="System Note">2025 return requested from borrower</td><td data-label="Status"><span class="badge badge-gray">Awaiting upload</span></td><td data-label="Action"><button type="button" class="prototype-button">View</button></td></tr>
             </tbody>
           </table>
         </div>
